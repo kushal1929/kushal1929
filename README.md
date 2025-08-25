@@ -39,8 +39,10 @@ Eager to contribute to innovative projects and enhance technical expertise in a 
 
 ## 📫 Let's Connect
 
-[LinkedIn] (https://www.linkedin.com/in/kushal-b-n-031777270)  
-📧 Email: [kushalnagarah2002@gmail.com](mailto:kushalnagarah2002@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/kushal-b-n-031777270)  
+- 📧 [Email](mailto:kushalnagaraj2002@gmail.com)  
+- 🌐 [Portfolio](https://kushal1929.netlify.app)  
+
 
 ---
 
