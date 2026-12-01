@@ -16,15 +16,15 @@ Here are some ideas to get you started:
 -->
 # 👋 Hello World, I'm B N Kushal
 
-🎯 **Aspiring Frontend / Full Stack Developer**  
-💻 B.E. in Computer Science Engineering  
-🚀 Passionate about building web applications and user interfaces!
+**Data Engineer by profession**
+🎯 Frontend / Full Stack Developer
+🚀 Passionate about building web applications & pixel perfect user interfaces!
 
 ---
 
-## 🧠 About Me
+## 🧠 Me
 
-I'm a tech enthusiast aiming to grow in the software development space with a focus on frontend and full stack technologies. I enjoy learning and applying my skills through projects and collaborations.
+I'm a Data Engineer with a focus on frontend and full stack technologies. I enjoy developing something new & applying my skills through projects and collaborations.
 Eager to contribute to innovative projects and enhance technical expertise in a dynamic environment
 
 ---
@@ -32,8 +32,8 @@ Eager to contribute to innovative projects and enhance technical expertise in a 
 ## 🚀 Skills & Technologies
 
 - **Languages:** Java, C++, Python, JavaScript (Basics)
-- **Web Technologies:** HTML, Django, React.js
-- **Operating Systems:** Windows (7, 10, 11), Linux (Mint, Puppy)
+- **Web Technologies:** Next.js, HTML, Django, React.js
+- **Tools:** claude code, AWS, Amazon Bedrock, Cypress 
 
 ---
 
@@ -46,18 +46,10 @@ Eager to contribute to innovative projects and enhance technical expertise in a 
 
 ---
 
-## 🌱 Currently Learning
-
-- React + State Management (Redux)
-- Backend with Node.js & Express
-- API integration and authentication
-
----
-
 ## 📌 Unique Fact
 
-> I like exploring lightweight Linux distros and customizing my dev environment!
-> Love to learn multiple sports rather then multiple languages and tech. 
+> Love to Game RPG & multiplayer and customizing my dev environment!
+> Interest in learing multiple sports rather then multiple languages and tech. 
 ---
 
 <!-- You can also add GitHub Stats if you want later -->
